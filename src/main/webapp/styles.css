@@ -1,0 +1,217 @@
+body {
+    background: #1e1e2f;
+    color: #f5f5f5;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 1px solid #444;
+}
+.icon {
+    background: #2a2a3a;
+    border-radius: 10px;
+    padding: 1rem;
+    font-size: 2rem;
+}
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 1px;
+}
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    background: #222;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+}
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    justify-content: center;
+}
+.category-card {
+    background: #2a2a3a;
+    border-radius: 12px;
+    padding: 1.5rem;
+    min-width: 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+    transition: background .2s, transform .2s;
+}
+.category-card:hover {
+    background: #3b3b4a;
+    transform: translateY(-2px);
+}
+.category-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: .5rem;
+}
+.category-amount {
+    color: #ffd97a;
+    font-size: 1.1rem;
+}
+.gallery-btn {
+    background: #3b3b4a;
+    border: none;
+    padding: .7rem 1.5rem;
+    border-radius: 8px;
+    color: #8edbf0;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background .2s, color .2s;
+}
+.gallery-btn:hover {
+    background: #38b6ff;
+    color: #fff;
+}
+.expenses-panel {
+    border-top: 1px solid #444;
+    padding-top: 1rem;
+    margin-top: 2rem;
+}
+.tabs {
+    margin-bottom: 1.5rem;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+.tabs button {
+    background: none;
+    border: none;
+    color: #6fc1f3;
+    font-size: 1.1rem;
+    cursor: pointer;
+    padding: .5rem 1rem;
+    transition: color .2s, border-bottom .2s;
+}
+.tabs button.active, .tabs button:focus {
+    color: #fff;
+    border-bottom: 2px solid #38b6ff;
+    font-weight: bold;
+}
+.expenses-list {
+    margin-top: 1.5rem;
+}
+.date-section {
+    margin-bottom: 2rem;
+}
+.date-header {
+    font-size: 1.2rem;
+    color: #c3f0f6;
+    margin-bottom: .7rem;
+    font-weight: 600;
+}
+.expense-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: .5rem;
+    background: #2a2a3a;
+    border-radius: 10px;
+    padding: .8rem 1.4rem;
+    font-size: 1.1rem;
+    transition: background .2s;
+}
+.expense-entry:hover {
+    background: #3b3b4a;
+}
+.expense-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.expense-category {
+    color: #0bbf8c;
+    font-size: 1rem;
+}
+.expense-amount {
+    color: #ffd97a;
+    font-size: 1.1rem;
+}
+.expense-date {
+    color: #abb6c7;
+    font-size: .9rem;
+}
+.add-expense-title {
+    margin-top: 2.7rem;
+    font-size: 1.2rem;
+    color: #5daafd;
+    font-weight: 600;
+}
+.add-expense-form {
+    display: flex;
+    gap: 1rem;
+    margin-top: .8rem;
+    align-items: end;
+    flex-wrap: wrap;
+}
+.add-expense-form label {
+    font-size: 1rem;
+    margin-bottom: .3rem;
+    display: block;
+}
+.add-expense-form input,
+.add-expense-form select {
+    background: #212226;
+    border: 1px solid #464646;
+    padding: .7rem;
+    border-radius: 7px;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    margin-bottom: .2rem;
+    min-width: 140px;
+}
+.add-expense-form input:focus, .add-expense-form select:focus {
+    border-color: #38b6ff;
+}
+.add-expense-form button {
+    background: #27c4fa;
+    color: #17181b;
+    border: none;
+    padding: .8rem 2rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background .2s;
+}
+.add-expense-form button:hover {
+    background: #1797d6;
+}
+.message {
+    margin-top: 1.2rem;
+    padding: .6rem 1.3rem;
+    background: #289c5d;
+    border-radius: 7px;
+    color: #fff;
+    font-weight: 500;
+    display: none;
+}
+@media (max-width: 700px) {
+    main, .categories, header {
+        margin: 0.7rem !important;
+        padding: 1rem !important;
+    }
+    .categories {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .add-expense-form {
+        flex-direction: column;
+        gap: .6rem;
+    }
+}
